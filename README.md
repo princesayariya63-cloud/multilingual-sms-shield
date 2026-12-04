@@ -1,4 +1,5 @@
-Multilingual SMS Shield
+Multilingual SMS ShieldLive 
+Demo: https://tamaro-app-link.streamlit.app
 
 A Machine Learning project to detect spam and legitimate SMS messages.
 
